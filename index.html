@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animated Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: #333;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* 🔥 Animated Gradient Background */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background: linear-gradient(270deg, #ff9a9e, #fad0c4, #a18cd1, #fbc2eb, #84fab0, #8fd3f4);
+      background-size: 1800% 1800%;
+      animation: gradientBG 18s ease infinite;
+      z-index: -1;
+    }
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      color: white;
+      padding: 70px 20px;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+    }
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.95;
+    }
+    nav { margin-top: 25px; }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s;
+    }
+    nav a:hover { color: #ffeb3b; }
+
+    /* Sections */
+    section {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 40px 20px;
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 15px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    }
+    section h2 {
+      margin-bottom: 20px;
+      font-size: 1.8rem;
+      border-bottom: 4px solid #6a11cb;
+      display: inline-block;
+      padding-bottom: 5px;
+      background: linear-gradient(135deg, #ff6a00, #ee0979);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Projects */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .project {
+      padding: 20px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #f6d365, #fda085);
+      color: #1d3557;
+      font-weight: 500;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .project:nth-child(2) {
+      background: linear-gradient(135deg, #84fab0, #8fd3f4);
+    }
+    .project:nth-child(3) {
+      background: linear-gradient(135deg, #f093fb, #f5576c);
+      color: white;
+    }
+    .project:hover {
+      transform: translateY(-8px) scale(1.03);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    /* Contact */
+    #contact a {
+      color: #2575fc;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    #contact a:hover { text-decoration: underline; }
+
+    /* Footer */
+    footer {
+      background: rgba(0,0,0,0.7);
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      border-top-left-radius: 12px;
+      border-top-right-radius: 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Hi, Kishore</h1>
+    <p>Creative Web Developer | Designer | Tech Enthusiast</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I love creating colorful, engaging, and responsive websites. 
+      With strong skills in HTML, CSS, and design, 
+      I bring ideas to life with creativity and clean code.
+    </p>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>Portfolio Website</h3>
+        <p>A vibrant personal portfolio built with HTML & CSS.</p>
+      </div>
+      <div class="project">
+        <h3>Landing Page</h3>
+        <p>A startup landing page with colorful design and responsive layout.</p>
+      </div>
+      <div class="project">
+        <h3>Creative Blog</h3>
+        <p>A blog site with animated gradients and modern UI.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:you@example.com">kishoremsd2597@gmail.com</a></p>
+    <p>LinkedIn: <a href="#">linkedin.com/in/KISHORE</a></p>
+    <p>GitHub: <a href="#">github.com/kishore</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Your Name | Made with ❤️ and CSS Animation</p>
+  </footer>
+
+</body>
+</html>
